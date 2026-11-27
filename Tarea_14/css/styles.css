@@ -1,0 +1,169 @@
+html {
+font-size: 10px;
+}
+
+body {
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+padding: 0;
+margin: 0;
+background-image: linear-gradient(to bottom, black, rgb(44, 0, 0));
+color: white;
+}
+
+#encabezado {
+border: 0.2rem solid pink;
+font-size: 2rem;
+position: sticky;
+top: 0%;
+z-index: 5;
+background-color: rgb(228, 94, 94);
+}
+
+.logo {
+border: 0.2rem solid rgb(235, 92, 52);
+border-radius: 45%;
+width: 20%;
+height: 30rem;
+}
+
+.logo img {
+width: 100%;
+height: 100%;
+border-radius: 45%;
+}
+
+#encabezado h1 {
+text-align: center;
+text-shadow: 0.2rem 0.2rem 0.5rem pink;
+position: absolute;
+top: 10rem;
+left: 30%;
+}
+
+#navegacion ul {
+list-style-type: none;
+padding-left: 0;
+position: absolute;
+top: 25%;
+right: 10%;
+border: 0.2rem solid red;
+width: 20%;
+text-align: center;
+font-size: 3rem;
+display: inline-block;
+}
+
+#contenedor-flexible {
+border: 0.2rem solid rgb(9, 22, 201);
+padding: 1rem;
+height: 200rem;
+/* propiedaD
+  DISPLAY:FLEX vuelve a un contenedor flexible  */
+display: flex;
+  /* flex direction: define el eje principal o main axis, en que va a trabajr flebox(row, column, row-reverse, column-reverse, column-reverse) */
+flex-direction: row;
+  /* align-items: define del eje cruzado o cross axis con el que va a trabajar flexbox */
+align-items:start;
+  /* justify-content: define a distrubir el espacio de los objetos flexibles a lo largo del eje principal o main axis */
+justify-content: space-between;
+}
+
+#navegacion ul li{
+    display: inline-block;
+}
+
+#elementos-posicionados {
+border: 0.2rem solid goldenrod;
+padding: 1rem;
+height: 150rem;
+position: relative;
+}
+
+.evangelion {
+border: 0.2rem solid rgb(61, 186, 224);
+width: 40rem;
+height: 50rem;
+margin: 0.5rem;
+position: absolute;
+top: 0rem;
+}
+
+.evangelion img {
+width: 100%;
+height: 100%;
+}
+
+.asuka {
+border: 0.2rem solid rgb(255, 147, 47);
+width: 40rem;
+height: 50rem;
+margin: 0.5rem;
+position: absolute;
+top: 0rem;
+right: 0rem;
+z-index: 2;
+}
+
+.asuka img {
+width: 100%;
+height: 100%;
+}
+
+.koko {
+border: 0.2rem solid rgb(212, 65, 185);
+width: 40rem;
+height: 50rem;
+margin: 0.5rem;
+position: absolute;
+bottom: 0rem;
+left: 0rem;
+}
+
+.koko img {
+width: 100%;
+height: 100%;
+}
+
+.sayonara {
+border: 0.2rem solid rgb(175, 47, 255);
+width: 40rem;
+height: 50rem;
+margin: 0.5rem;
+position: absolute;
+bottom: 0rem;
+right: 0rem;
+}
+
+.sayonara img {
+width: 100%;
+height: 100%;
+}
+/* Consulta de medios (medias queries) 
+Sirve para definir los estilos a elementos HTML, segun el tamaño de la pantalla de nuestro dispositivo 
+gracias a rsto se proporciona una herramienta que nos sirve para la creación de páginas web responsivas o adaptable.
+Si se definen varias consultas de medios, se deben poner en forma descendente según la media del dispositivo.
+Moviles (<480 px), Tablets (480-960 px), PC(960-1280 px)*/
+@media screen and (max-width: 1250px) {
+    #encabezado h1 {
+        left: 25%;  
+        font-size: 2rem;
+        }
+    .logo {
+        border: 0.2rem solid rgb(235, 92, 52);
+        border-radius: 45%;
+        width: 15%;
+        height: 25rem;
+        }
+}
+@media screen and (max-width: 930px) {
+    #encabezado h1 {
+        left: 25%;  
+        font-size: 1rem;
+        }
+    .logo {
+        border: 0.2rem solid rgb(235, 92, 52);
+        border-radius: 45%;
+        width: 10%;
+        height: 20rem;
+        } 
+}
